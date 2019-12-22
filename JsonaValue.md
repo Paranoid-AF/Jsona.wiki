@@ -1,5 +1,5 @@
 # JsonaValue
-The `Jsona` class is how values in JSON will be stored. Every single value created by Jsona is actually stored in `JsonaValue`, even arrays and objects in JSON are converted to arrays and dictionaries of `JsonaValue`.
+The `JsonaValue` class is how values in JSON will be stored. Every single value created by Jsona is actually stored in `JsonaValue`, even arrays and objects in JSON are converted to arrays and dictionaries of `JsonaValue`.
 
 ## Syntax
 There are currently 7 ways of instantiation, depending on which type this object will store.
