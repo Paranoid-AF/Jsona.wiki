@@ -2,8 +2,8 @@
 ```
 #include "Jsona/Jsona"
 void PluginInit(){
-	g_Module.ScriptInfo.SetAuthor("Paranoid_AF");
-	g_Module.ScriptInfo.SetContactInfo("https://github.com/Paranoid-AF");
+  g_Module.ScriptInfo.SetAuthor("Paranoid_AF");
+  g_Module.ScriptInfo.SetContactInfo("https://github.com/Paranoid-AF");
   string test = "{\"date\":\"20191223\",\"articles\":[{\"id\":12,\"title\":\"We're out of beta!\",\"category\":0},{\"id\":13,\"title\":\"The cake is a lie!\",\"category\":1}]}";
   Jsona psr;
   g_Game.AlertMessage(at_console, test+"\n");
