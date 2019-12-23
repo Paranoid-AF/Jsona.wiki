@@ -70,7 +70,6 @@ Gets the stored value. However, you should always [get the value type](https://g
 
 `dictionary@ getObject()` - Get a dictionary.
 
-```
 **NOTE:** It's recommended to use handles to array / dictionary, so when you modify the values within the array / dictionary, that array / dictionary in JsonaValue will also be modified. In this case, you won't need to use `set` methods every time you modify a value in the array / dictionary. This is bidirectional data flow, and it also saves memory. 
 
 Example:
@@ -78,7 +77,6 @@ Example:
   dic["node"] = JsonaValue("paranoid_af");
 
 The key is that `@`.
-```
 
 ### Operator Overloads
 For ease of access, JsonaValue overloads index operators, as you might want your code stylised like this:
