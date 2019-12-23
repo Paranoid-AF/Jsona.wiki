@@ -1,4 +1,5 @@
 # Demo
+## Code
 ```
 #include "Jsona/Jsona"
 void PluginInit(){
@@ -17,5 +18,47 @@ void PluginInit(){
   }
   val["articles"]["0"]["title"] = JsonaValue("Actually, no.");
   g_Game.AlertMessage(at_console, psr.stringify(val)+"\n");
+}
+```
+
+## Original Value
+```
+{
+  "date":"20191223",
+  "articles":
+  [
+    {
+      "id":12,
+      "title":"We're out of beta!",
+      "category":0
+      },
+    {
+      "id":13,
+      "title":"The cake is a lie!",
+      "category":1
+    }
+  ]
+}
+```
+
+## Result
+```
+{
+  "age":19,
+  "articles":
+  [
+    {
+      "category":0,
+      "id":12,
+      "title":"Actually, no."
+    },
+    {
+      "category":1,
+      "id":13,
+      "title":"The cake is a lie!"
+    }
+  ],
+  "date":"20191223 but whatever.",
+  "homepage":"https://github.com/Paranoid-AF"
 }
 ```
