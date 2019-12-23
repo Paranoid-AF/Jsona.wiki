@@ -84,6 +84,7 @@ For ease of access, JsonaValue overloads index operators, as you might want your
 variable[0]["key"][0]["key1"] // Not working though.
 ```
 In this case, JsonaValue accesses the value inside the array / dictionary for you. So you will always get the result as a JsonaValue. Get and set are both supported.
+
 **However**, due to limitation of AngelScript, you have to access an array value with a numeric string.
 ```
 variable["0"]["key"]["0"]["key1"] // This works.
