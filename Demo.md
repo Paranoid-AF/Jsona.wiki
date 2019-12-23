@@ -17,6 +17,7 @@ void PluginInit(){
     valInner.set(valInner.getString() + " but whatever.");
   }
   val["articles"]["0"]["title"] = JsonaValue("Actually, no.");
+  g_Game.AlertMessage(at_console, (val["articles"]["1"]["title"]).getString()+"\n");
   g_Game.AlertMessage(at_console, psr.stringify(val)+"\n");
 }
 ```
@@ -41,8 +42,9 @@ void PluginInit(){
 }
 ```
 
-## Result
+## Output (stylised)
 ```
+The cake is a lie!
 {
   "age":19,
   "articles":
