@@ -6,19 +6,18 @@ void PluginInit(){
   g_Module.ScriptInfo.SetAuthor("Paranoid_AF");
   g_Module.ScriptInfo.SetContactInfo("https://github.com/Paranoid-AF");
   string test = "{\"date\":\"20191223\",\"articles\":[{\"id\":12,\"title\":\"We're out of beta!\",\"category\":0},{\"id\":13,\"title\":\"The cake is a lie!\",\"category\":1}]}";
-  Jsona psr;
   g_Game.AlertMessage(at_console, test+"\n");
-  JsonaValue@ val = psr.parse(test);
-  dictionary@ root = val.getObject();
-  root["homepage"] = JsonaValue("https://github.com/Paranoid-AF");
-  root["age"] = JsonaValue(19);
-  JsonaValue@ valInner = val["date"];
-  if(valInner.type() == STRING_VALUE){
-    valInner.set(valInner.getString() + " but whatever.");
+  Jsona::Value@ val = Jsona::parse(test);
+  dictionary@ root = dictionary(val);
+  root["homepage"] = Jsona::Value("https://github.com/Paranoid-AF");
+  root["age"] = Jsona::Value(19);
+  Jsona::Value@ valInner = val["date"];
+  if(valInner.type() == Jsona::STRING_VALUE){
+    valInner.set(string(valInner) + " but whatever.");
   }
-  val["articles"]["0"]["title"] = JsonaValue("Actually, no.");
-  g_Game.AlertMessage(at_console, (val["articles"]["1"]["title"]).getString()+"\n");
-  g_Game.AlertMessage(at_console, psr.stringify(val)+"\n");
+  val["articles"]["0"]["title"] = Jsona::Value("Actually, no.");
+  g_Game.AlertMessage(at_console, string(val["articles"]["1"]["title"])+"\n");
+  g_Game.AlertMessage(at_console, Jsona::stringify(val)+"\n");
 }
 ```
 
