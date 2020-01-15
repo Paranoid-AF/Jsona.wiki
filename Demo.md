@@ -1,6 +1,6 @@
 # Demo
 ## Code
-```
+```AngelScript
 #include "Jsona/Jsona"
 void PluginInit(){
   g_Module.ScriptInfo.SetAuthor("Paranoid_AF");
