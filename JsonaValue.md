@@ -81,6 +81,9 @@ Example:
 
 The key is that `@`.
 
+### stringify
+To stringify current `Value`, just use `stringify()` method. It returns a string, which...is stringified JSON value. It's that simple.
+
 ### Operator Overloads
 For ease of access, Value overloads index operators, as you might want your code stylised like this:
 ```
