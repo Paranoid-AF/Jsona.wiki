@@ -1,5 +1,5 @@
 # Jsona
-`Jsona` is a namespace contains functions for parsing JSON into `Value` and stringifying `Value` back into JSON, and a class called [Value](https://github.com/Paranoid-AF/Jsona/wiki/JsonaValue) for storage of data.
+`Jsona` is a namespace containing functions for parsing JSON into `Value` and stringifying `Value` back into JSON, and a class called [Value](https://github.com/Paranoid-AF/Jsona/wiki/JsonaValue) for storage of data.
 
 ## Functions
 ### Jsona::parse()
