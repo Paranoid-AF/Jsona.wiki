@@ -63,8 +63,7 @@ void PluginInit(){
 The cake is a lie!
 {
   "age":19,
-  "articles":
-  [
+  "articles":[
     {
       "category":0,
       "id":12,
@@ -74,7 +73,8 @@ The cake is a lie!
       "category":1,
       "id":13,
       "title":"The cake is a lie!"
-    }
+    },
+    "Hello"
   ],
   "date":"20191223 but whatever.",
   "homepage":"https://github.com/Paranoid-AF"
