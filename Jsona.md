@@ -1,27 +1,23 @@
 # Jsona
-The `Jsona` class contains methods for parsing JSON into `JsonaValue` and stringifying `JsonaValue` back into JSON.
+`Jsona` is a namespace contains functions for parsing JSON into `Value` and stringifying `Value` back into JSON, and a class called [Value](https://github.com/Paranoid-AF/Jsona/wiki/JsonaValue) for storage of data.
 
-## Syntax
-To make use of this class, you will need to instantiate it.
-Simply ``Jsona *ComeUpWithANameHere*;`` will do the work.
-
-## Methods
-### Jsona.parse()
-Parses JSON into a [JsonaValue](https://github.com/Paranoid-AF/Jsona/wiki/JsonaValue).
+## Functions
+### Jsona::parse()
+Parses JSON into a [Value](https://github.com/Paranoid-AF/Jsona/wiki/JsonaValue).
 #### Parameters
 `str` string
 The string to parse as JSON.
 
 #### Return Value
-**JsonaValue@** The value of the JSON (can be array or object) stored in JsonaValue.
+**Value@** The value of the JSON (can be array or object) stored in Value.
 
 ***
 
-### Jsona.stringify()
-Converts [JsonaValue](https://github.com/Paranoid-AF/Jsona/wiki/JsonaValue) back into JSON.
+### Jsona::stringify()
+Converts [Value](https://github.com/Paranoid-AF/Jsona/wiki/JsonaValue) back into JSON.
 #### Parameters
-`head` JsonaValue@
+`head` Value@
 The root of JSON object tree, also the value returned by `Jsona.parse()`.
 
 #### Return Value
-**JsonaValue@** The value of the JSON (can be array or object) stored in JsonaValue.
+**Value@** The value of the JSON (can be array or object) stored in Value.
