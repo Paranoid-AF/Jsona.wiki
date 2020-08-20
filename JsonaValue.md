@@ -52,10 +52,10 @@ Changes the stored value to another value.
 
 ### type
 Gets which type the store value is.
-`ValueType type()` - Gets which type the store value is. See more about **ValueType** [here](https://github.com/Paranoid-AF/Jsona/wiki/Value#Enum).
+`ValueType type()` - Gets which type the store value is. See more about **ValueType** [here](https://github.com/Paranoid-AF/Jsona/wiki/JsonaValue#Enum).
 
 ### get
-Gets the stored value. However, you should always [get the value type](https://github.com/Paranoid-AF/Jsona/wiki/Value#type) to use the correct method before getting the value, unless you're confident about that.
+Gets the stored value. However, you should always [get the value type](https://github.com/Paranoid-AF/Jsona/wiki/JsonaValue#type) to use the correct method before getting the value, unless you're confident about that.
 
 To get the value inside `Value`, you just need to **convert** it into its designated type.
 
