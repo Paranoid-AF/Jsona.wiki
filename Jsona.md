@@ -8,7 +8,7 @@ Parses JSON into a [JsonaValue](https://github.com/Paranoid-AF/Jsona/wiki/JsonaV
 `string` **str**: The string to parse as JSON.
 
 #### Return Value
-**Value@** The value of the JSON (can be array or object) stored in JsonaValue.
+`Value@` The value of the JSON (can be array or object) stored in JsonaValue.
 
 ***
 
@@ -18,4 +18,4 @@ Converts [JsonaValue](https://github.com/Paranoid-AF/Jsona/wiki/JsonaValue) back
 `Value@` **head**: The root of JSON object tree, also the value returned by `Jsona.parse()`.
 
 #### Return Value
-**string** A string containing the value of the JSON (can be array or object) stored in JsonaValue.
+`string` A string containing the value of the JSON (can be array or object) stored in JsonaValue.
