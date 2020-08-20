@@ -5,9 +5,9 @@
 
 [**Learn more »**](https://github.com/Paranoid-AF/Jsona/wiki/Jsona)
 
-## Value
-Every single value created by Jsona is actually stored in `Value`, even arrays and objects in JSON are converted to arrays and dictionaries of `Value`.
-It also provides convenient ways of accessing values in deep trees of JSON array and objects. And you could modify the values in `Value`, too.
+## JsonaValue
+Every single value created by Jsona is actually stored in `JsonaValue`, even arrays and objects in JSON are converted to arrays and dictionaries of `JsonaValue`.
+It also provides convenient ways of accessing values in deep trees of JSON array and objects. And you could modify the values in `JsonaValue`, too.
 
 [**Learn more »**](https://github.com/Paranoid-AF/Jsona/wiki/JsonaValue)
 
