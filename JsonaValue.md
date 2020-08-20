@@ -1,5 +1,4 @@
-# Value
-The `Value` class is how values in JSON will be stored. Every single value created by Jsona is actually stored in `Value`, even arrays and objects in JSON are converted to arrays and dictionaries of `Value`.
+The `JsonaValue` class is how values in JSON will be stored. Every single value created by Jsona is actually stored in `JsonaValue`, even arrays and objects in JSON are converted to arrays and dictionaries of `JsonaValue`.
 
 ## Syntax
 There are currently 7 ways of instantiation, depending on which type this object will store.
@@ -57,19 +56,19 @@ Gets which type the store value is.
 ### get
 Gets the stored value. However, you should always [get the value type](https://github.com/Paranoid-AF/Jsona/wiki/JsonaValue#type) to use the correct method before getting the value, unless you're confident about that.
 
-To get the value inside `Value`, you just need to **convert** it into its designated type.
+To get the value inside `JsonaValue`, you just need to **convert** it into its designated type.
 
-`bool(Value@)` - Get a boolean value.
+`bool(JsonaValue@)` - Get a boolean value.
 
-`string(Value@)` - Get a string value.
+`string(JsonaValue@)` - Get a string value.
 
-`int(Value@)` - Get a integer value.
+`int(JsonaValue@)` - Get a integer value.
 
-`double(Value@)` - Get a real number value.
+`double(JsonaValue@)` - Get a real number value.
 
-`array<Value@>(Value@)` - Get an array.
+`array<Value@>(JsonaValue@)` - Get an array.
 
-`dictionary(Value@)` - Get a dictionary.
+`dictionary(JsonaValue@)` - Get a dictionary.
 
 (There's no method for null type, as...null is null, null never changes.)
 
@@ -77,19 +76,19 @@ To get the value inside `Value`, you just need to **convert** it into its design
 
 Example:
   dictionary@ dic = dictionary(val);
-  dic["node"] = Value("paranoid_af");
+  dic["node"] = JsonaValue("paranoid_af");
 
 The key is that `@`.
 
 ### stringify
-To stringify current `Value`, just use `stringify()` method. It returns a string, which...is stringified JSON value. It's that simple.
+To stringify current `JsonaValue`, just use `stringify()` method. It returns a string, which...is stringified JSON value. It's that simple.
 
 ### Operator Overloads
-For ease of access, Value overloads index operators, as you might want your code stylised like this:
+For ease of access, JsonaValue overloads index operators, as you might want your code stylised like this:
 ```
 variable[0]["key"][0]["key1"] // Not working though.
 ```
-In this case, Value accesses the value inside the array / dictionary for you. So you will always get the result as a Value. Get and set are both supported.
+In this case, JsonaValue accesses the value inside the array / dictionary for you. So you will always get the result as a JsonaValue. Get and set are both supported.
 
 **However**, due to limitation of AngelScript, you have to access an array value with a numeric string.
 ```
