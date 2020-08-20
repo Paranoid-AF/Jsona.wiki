@@ -20,4 +20,4 @@ Converts [JsonaValue](https://github.com/Paranoid-AF/Jsona/wiki/JsonaValue) back
 The root of JSON object tree, also the value returned by `Jsona.parse()`.
 
 #### Return Value
-**Value@** A string containing the value of the JSON (can be array or object) stored in JsonaValue.
+**string** A string containing the value of the JSON (can be array or object) stored in JsonaValue.
