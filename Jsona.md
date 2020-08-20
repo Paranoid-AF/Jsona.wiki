@@ -5,8 +5,7 @@
 ### Jsona::parse()
 Parses JSON into a [JsonaValue](https://github.com/Paranoid-AF/Jsona/wiki/JsonaValue).
 #### Parameters
-`str` string
-The string to parse as JSON.
+`string` **str**: The string to parse as JSON.
 
 #### Return Value
 **Value@** The value of the JSON (can be array or object) stored in JsonaValue.
@@ -16,8 +15,7 @@ The string to parse as JSON.
 ### Jsona::stringify()
 Converts [JsonaValue](https://github.com/Paranoid-AF/Jsona/wiki/JsonaValue) back into a JSON string.
 #### Parameters
-`head` Value@
-The root of JSON object tree, also the value returned by `Jsona.parse()`.
+`Value@` **head**: The root of JSON object tree, also the value returned by `Jsona.parse()`.
 
 #### Return Value
 **string** A string containing the value of the JSON (can be array or object) stored in JsonaValue.
